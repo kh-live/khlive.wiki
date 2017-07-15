@@ -10,3 +10,8 @@ Here you will find additional information to assisting you in setting up and usi
 - ## [Setting Up a Raspberry Pi](https://www.youtube.com/watch?v=U7Dj7R8bu4k)
 - ## [Get the raspberry pi going](https://github.com/kh-live/khlive/wiki/Rasberry-Pi-Setup)
 - ## [Optional](https://github.com/kh-live/khlive/wiki/Optional-Hardware)
+
+# Installation
+
+- ## [Manual]()
+- ## [Manual no VOIP]()

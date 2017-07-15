@@ -1,5 +1,3 @@
 Welcome to the khlive wiki!
 
-- Hardware requirements
-- Administration Guide
-- User Guide
+Here you will find additional information to assisting you in setting up and using the kh-live system

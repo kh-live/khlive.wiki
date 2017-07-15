@@ -8,4 +8,4 @@
 
 * [Power supply](http://za.rs-online.com/web/p/plug-in-power-supply/8226373/?origin=PSF_430702)
 
-* min 16GB microSD card [check compatibility](http://elinux.org/RPi_SD_cards)
+* Min 16GB microSD card [check compatibility](http://elinux.org/RPi_SD_cards)

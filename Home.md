@@ -13,5 +13,5 @@ Here you will find additional information to assisting you in setting up and usi
 
 # Installation
 
-- ## [Manual]()
-- ## [Manual no VOIP]()
+- ## [Manual](https://github.com/kh-live/khlive/wiki/Manual-installation)
+- ## [Manual no VOIP](https://github.com/kh-live/khlive/wiki/Manual-Installation-No-VOIP)

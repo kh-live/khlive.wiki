@@ -50,4 +50,34 @@
 
 3. Log in with the username “pi” and the password you set earlier.
 
-### Connect remotely
+### Setup
+
+1. Update the kernel to the latest one: `sudo rpi-update`
+
+*this seems to be important we must run it until it says firmware *up to date* so we run the latest version of the kernel. Don't run after the sources have been prepared and dahdi modules installed though otherwise you'll need to recompile dahdi*
+
+2. Reboot the server
+
+3. Log back in and make sure we are running the latest kernel: `sudo uname -r`, This should give you a number such as : 4.1.4+
+
+### Install tools and prerequisites
+
+1. Update the package database: `sudo apt-get update`
+
+2. Install small utils: `sudo apt-get install screen wget nano tar dos2unix`
+
+3. Install compiler: `sudo apt-get install cpp-4.7 gcc-4.7`
+
+4. [Open this link](http://www.niksula.hut.fi/~mhiienka/Rpi/linux-headers-rpi/) then copy of the headers for your current version.
+
+5. then install the headers (Replace the link and file names with the right one for your kernel):
+
+a. `sudo su cd /root/`
+
+b. `wget http://www.niksula.hut.fi/~mhiienka/Rpi/linux-headers-rpi/linux-headers-3.18.11%2b_3.18.11%2b-2_armhf.deb`
+
+c. `dpkg -i linux-headers-3.18.7+_3.18.7+-2_armhf.deb`
+
+6. 
+
+

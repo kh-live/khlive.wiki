@@ -14,21 +14,23 @@
 
 6. Once the file opens change the file where indicated to look like this (May look different based on your setup):
 
-auto lo
-iface lo inet loopback 
-auto eth0
- 
-iface eth0 inet static 
+**auto lo**
 
-address 192.168.1.123
- 
-netmask 255.255.255.0
- 
-gateway `Your IP address`
+**iface lo inet loopback**
 
-dns-nameservers 8.8.8.8
+**auto eth0**
+ 
+**iface eth0 inet static** 
 
-dns-nameservers 8.8.4.4
+**address 192.168.1.123**
+ 
+**netmask 255.255.255.0**
+ 
+**gateway** `Your IP address`
+
+**dns-nameservers 8.8.8.8**
+
+**dns-nameservers 8.8.4.4**
 
 7. Press `ctrl + x` to **save**. then `y` confirm changes
 

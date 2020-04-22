@@ -4,7 +4,7 @@ Here you will find additional information to assisting you in setting up and usi
 
 For the most up to date Documentation visit [kh-live-wiki](http://wiki.kh-live.co.za/doku/doku.php)
 
-# [OCTOBER 12 2016]() (DATE OF LAST UPDATE) 
+# [OCTOBER 12 2016]() (DATE OF LAST DOCUMENTATION UPDATE) 
 
 # Hardware
 

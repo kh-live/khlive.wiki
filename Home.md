@@ -2,7 +2,9 @@ Welcome to the khlive wiki!
 
 Here you will find additional information to assisting you in setting up and using the kh-live system
 
+For the most up to date Documentation visit [kh-live-wiki](http://wiki.kh-live.co.za/doku/doku.php)
 
+# [OCTOBER 12 2016]() (DATE OF LAST UPDATE) 
 
 # Hardware
 
